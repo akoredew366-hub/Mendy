@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="logo.png" type="image/png">
+    <link rel="stylesheet" href="style.css">
+    <title>Wanderly - Explore the World</title>
+</head>
+<body>
+<header>
+    <nav class="container">
+        <div class="logo">
+            <img src="logo.png" alt="Wanderly Logo">
+            <span>Wanderly</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home" onclick="scrollToSection('home')">Home</a></li>
+            <li><a href="#features" onclick="scrollToSection('features')">Features</a></li>
+            <li><a href="#destinations" onclick="scrollToSection('destinations')">Destinations</a></li>
+            <li><a href="#about" onclick="scrollToSection('about')">About</a></li>
+            <li><a href="#quiz" onclick="scrollToSection('quiz')">Quiz</a></li>
+            <li><a href="#contact" onclick="scrollToSection('contact')">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <div class="hero-content container">
+        <h1>Discover Your Next Adventure</h1>
+        <p>Explore breathtaking destinations and create unforgettable memories with Wanderly.</p>
+        <button onclick="scrollToSection('destinations')">Explore Now</button>
+    </div>
+</section>
+
+<section id="features" class="features container">
+    <div class="feature">
+        <h3>Personalized Trips</h3>
+        <p>Plan unique journeys that match your style and preferences effortlessly.</p>
+    </div>
+    <div class="feature">
+        <h3>24/7 Support</h3>
+        <p>Our team is here to help you anytime, anywhere in the world.</p>
+    </div>
+    <div class="feature">
+        <h3>Exclusive Deals</h3>
+        <p>Save on hotels, flights, and tours with exclusive Wanderly discounts.</p>
+    </div>
+</section>
+
+<section id="destinations" class="destinations container">
+    <h2>Popular Destinations</h2>
+    <div class="cards">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1505761671935-60b3a7427bad?q=80&w=1200&auto=format&fit=crop" alt="Lisbon">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1505761671935-60b3a7427bad?q=80&w=1200&auto=format&fit=crop" alt="Lisbon">
+            <div class="card-info">
+                <h4>Lisbon, Portugal</h4>
+                <p>Historic streets and scenic views from every corner.</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1518684079-4c0b91f9c5c6?q=80&w=1200&auto=format&fit=crop" alt="Bali">
+            <div class="card-info">
+                <h4>Bali, Indonesia</h4>        <div class="card">
+                 p>Beach paradi   with tranquil retreats and vibrant nightlife.</p>
+            </div>
+        </div>
+        <div class="card">
+            <img sr ="ht ps:// mages.unsplash.com/photo-1505765051133-3a1f14f7b4c9?q=80&w=1200&aut =format&fit=crop" alt="Kyoto">
+            <div class="card-info">
+                <h4>Kyoto, Japa </h4>
+                <p>Anc ent temples an  beautiful gardens blend tradition with peace.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id <img src="https://images.unsplash.com/photo-1505761671935-60b3a7427bad?q=80&w=1200&auto=format&fit=crop" alt="Lisbon">
+            <div class="card-info">
+                <h4>Lisbon, Portugal</h4>
+                <p>Historic streets and scenic views from every corner.</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1518684079-4c0b91f9c5c6?q=80&w=1200&auto=format&fit=crop" alt="Bali">
+            <div class="card-info">
+                <h4>Bali, Indonesia</h4>
+                <p>Beach paradise with tranquil retreats and vibrant nightlife.</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1505765051133-3a1f14f7b4c9?q=80&w=1200&auto=format&fit=crop" alt="Kyoto">
+            <div class="card-info">
+                <h4>Kyoto, Japan</h4>
+                <p>Ancient temples and beautiful gardens blend tradition with peace.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="about" class="about">
+    <div class="container about-content">
+        <div class="about-text">
+            <h2>About Wanderly</h2>
+            <p>Wanderly is a modern travel company designed to make exploration simple, inspiring, and affordable. Our mission is to connect travelers with authentic experiences around the world. Whether you’re seeking an adventure, a romantic getaway, or cultural immersion — Wanderly curates the perfect trip for you.</p>
+        </div>
+        <div class="about-img">
+            <img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?q=80&w=800&auto=format&fit=crop" alt="About Wanderly">
+        </div>
+    </div>
+</section>
+
+<section id="quiz" class="quiz container">
+    <h2>Travel Quiz Challenge</h2>
+    <p>Test your travel knowledge with our fun quiz!</p>
+    <div id="quiz-container">
+        <div id="question-container">
+            <h3 id="question">Question will appear here</h3>
+            <div id="options"></div>
+        </div>
+        <div id="result-container" style="display: none;">
+            <h3 id="result">Quiz Complete!</h3>
+            <p id="score">Your score: </p>
+            <button id="restart-btn">Restart Quiz</button>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="contact container">
+    <h2>Contact Us</h2>
+    <form onsubmit="event.preventDefault();sendMessage();">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="email" id="email" placeholder="Your Email" required>
+        <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2025 Wanderly. All rights reserved. | Designed with love and wanderlust.</p>
+</footer>
+
+<script>
+function scrollToSection(id){document.getElementById(id).scrollIntoView({behavior:'smooth'});}
+function sendMessage(){
+const name=document.getElementById('name').value;
+alert(`Thank you, ${name}! Your message has been sent successfully.`);
+}
+
+// Quiz functionality
+const quizData = [
+    {
+        question: "What is the capital of France?",
+        options: ["London", "Berlin", "Paris", "Madrid"],
+        correct: 2
+    },
+    {
+        question: "Which is the longest river in the world?",
+        options: ["Amazon", "Nile", "Yangtze", "Mississippi"],
+        correct: 1
+    },
+    {
+        question: "What is the highest mountain in the world?",
+        options: ["K2", "Kangchenjunga", "Everest", "Lhotse"],
+        correct: 2
+    },
+    {
+        question: "Which country has the most natural lakes?",
+        options: ["Canada", "Russia", "Finland", "Sweden"],
+        correct: 0
+    },
+    {
+        question: "What is the smallest country in the world?",
+        options: ["Monaco", "Vatican City", "San Marino", "Liechtenstein"],
+        correct: 1
+    }
+];
+
+let currentQuestion = 0;
+let score = 0;
+
+function loadQuestion() {
+    const questionElement = document.getElementById('question');
+    const optionsElement = document.getElementById('options');
+
+    questionElement.textContent = quizData[currentQuestion].question;
+    optionsElement.innerHTML = '';
+
+    quizData[currentQuestion].options.forEach((option, index) => {
+        const optionElement = document.createElement('div');
+        optionElement.className = 'option';
+        optionElement.textContent = option;
+        optionElement.onclick = () => selectOption(index);
+        optionsElement.appendChild(optionElement);
+    });
+}
+
+function selectOption(selectedIndex) {
+    const options = document.querySelectorAll('.option');
+    const correctIndex = quizData[currentQuestion].correct;
+
+    options.forEach((option, index) => {
+        if (index === correctIndex) {
+            option.classList.add('correct');
+        } else if (index === selectedIndex && index !== correctIndex) {
+            option.classList.add('incorrect');
+        }
+        option.onclick = null; // Disable further clicks
+    });
+
+    if (selectedIndex === correctIndex) {
+        score++;
+    }
+
+    setTimeout(() => {
+        currentQuestion++;
+        if (currentQuestion < quizData.length) {
+            loadQuestion();
+        } else {
+  html>
+            showResult();
+        }
+    }, 1000);
+}
+
+function showResult() {
+    document.getElementById('question-container').style.display = 'none';
+    document.getElementById('result-container').style.display = 'block';
+    document.getElementById('score').textContent = `Your score: ${score}/${quizData.length}`;
+}
+
+function restartQuiz() {
+    currentQuestion = 0;
+    score = 0;
+    document.getElementById('question-container').style.display = 'block';
+    document.getElementById('result-container').style.display = 'none';
+    loadQuestion();
+}
+
+document.addEventListener('DOMContentLoaded', loadQuestion);
+document.getElementById('restart-btn').onclick = restartQuiz;
+</script>
+</body>
+</html>
+  html>
+  
